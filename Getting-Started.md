@@ -1,0 +1,2 @@
+## Getting Started with Powershell Tutorials
+PowerShell is a command-line shell and scripting language for managing and automating tasks on Windows operating systems. It's designed to be both interactive and scriptable, allowing users to perform a wide range of administrative tasks efficiently.
