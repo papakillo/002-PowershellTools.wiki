@@ -2,8 +2,10 @@
 
 Here are some practical examples to help you understand how to use our project.
 
-## Example 1
-Description and code for example 1.
+## Understanding strings
+A string is a sequence of characters. It is used to store text.  
+`$string = "Hello, World!"
+`
 
 ## Example 2
 Description and code for example 2.
