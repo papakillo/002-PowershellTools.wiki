@@ -3,7 +3,7 @@ PowerShell scripting is a way to automate tasks on Windows computers using a lan
 - [Practical Examples](Practical-Examples)
 - [Basic Concepts](Basic-Concepts)
 
-The basic useful cmdlets that form the foundation of good practice of powershell scripting 
+The basic useful cmdlets that form the foundation of good practice of powershell scripting   
 Lists the contents of a directory (similar to dir or ls): 
 `
 Get-ChildItem -Path C:\Files
