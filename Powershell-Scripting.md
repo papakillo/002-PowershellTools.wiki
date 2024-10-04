@@ -12,3 +12,10 @@ Get-ChildItem -Path C:\Files
 `
  Set-Location -Path C:\Files
 `
+* Creates a new file, folder, or other item:
+`New-Item -Path "C:\Files\example.txt" -ItemType File`
+* Remove an items from a directories
+`
+Remove-Item -Path "C:\Files\example.txt"
+`
+
