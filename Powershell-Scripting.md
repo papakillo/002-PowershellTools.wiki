@@ -1,5 +1,10 @@
 PowerShell scripting is a way to automate tasks on Windows computers using a language called PowerShell. It lets you write scripts that provides instructions for the computer to follow. These scripts can help you do things like manage files, configure settings, and perform system tasks without having to click around manually. PowerShell scripts use small commands called cmdlets, which you can combine to perform more complex tasks. This makes it easier for IT professionals to handle repetitive jobs quickly and efficiently.
 
-## Contents
 - [Practical Examples](Practical-Examples)
 - [Basic Concepts](Basic-Concepts)
+
+The basic useful cmdlets that form the foundation of good practice of powershell scripting 
+Lists the contents of a directory (similar to dir or ls): 
+`
+Get-ChildItem -Path C:\Files
+`
