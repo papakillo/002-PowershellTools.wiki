@@ -8,7 +8,7 @@ The basic useful cmdlets that form the foundation of good practice of powershell
 `
 Get-ChildItem -Path C:\Files
 `
-* Changes the current directory:
+* Changes the current directory:  
 `
  Set-Location -Path C:\Files
 `
